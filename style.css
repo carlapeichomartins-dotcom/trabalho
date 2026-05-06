@@ -1,0 +1,70 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color:rgb(10, 223, 238);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+
+.landing-pai{
+    background-color:rgba(255, 205, 238, 0.945);
+    width: 900px;
+    height: 500px;
+    display: flex;
+    border-radius: 25px;
+    box-shadow: 15px 15px 20px black;
+}
+
+.lado-esquerdo{
+    width:40%;
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+}  
+
+.lado-direito{
+    width:60%;
+    overflow: hidden;
+    display: flex;
+    justify-content:right;
+
+}   
+
+.lado-direito img{
+    filter: drop shadow(-15px 15px 20px black);
+}
+
+.lado-esquerdo h2{
+    font-size: 30px;
+}
+.texto{
+    margin-bottom: 20px;
+}
+.dados{
+    display: flex;
+    flex-direction:column;
+    gap: 10px;
+    
+}
+.dados input{
+    padding: 6px;
+}
+.dados button{
+    padding: 6px;
+    background-color: rgb(238, 87, 132);
+    color:black;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.dados button:hover{
+    background-color:blueviolet;
+    font-size: 15px;
+}
